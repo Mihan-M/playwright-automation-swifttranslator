@@ -72,7 +72,7 @@ npx playwright test --headed
 
 * Make sure browsers are installed before running tests:
 
-```bash
+```
 npx playwright install
 
 ---
@@ -82,7 +82,3 @@ npx playwright install
 Contributions are welcome. Feel free to open issues or submit pull requests to improve test coverage or project structure.
 
 ---
-
-## 📄 License
-
-This project is open‑source and available under the MIT License.
